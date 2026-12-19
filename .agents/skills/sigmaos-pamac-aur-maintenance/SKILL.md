@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pamac-aur-maintenance
-description: Maintain SigmaOS-pamac-aur (system): pamac-aur component: real implementation with passing tests.
+description: "Maintain SigmaOS-pamac-aur (system): pamac-aur component: real implementation with passing tests."
 ---
 
 # SigmaOS-pamac-aur Maintenance & Parity Skill
